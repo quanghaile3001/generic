@@ -1,0 +1,587 @@
+{
+    "exportFormatVersion":  2,
+    "containerVersion":  {
+                             "accountId":  "6409855647",
+                             "containerId":  "289934192",
+                             "containerVersionId":  "0",
+                             "container":  {
+                                               "accountId":  "6409855647",
+                                               "containerId":  "289934192",
+                                               "name":  "greenfood.food",
+                                               "publicId":  "GTM-PZQ6TFLQ",
+                                               "usageContext":  [
+                                                                    "WEB"
+                                                                ]
+                                           },
+                             "tag":  [
+                                         {
+                                             "accountId":  "6409855647",
+                                             "containerId":  "289934192",
+                                             "tagId":  "1",
+                                             "name":  "GA4 - Google tag",
+                                             "type":  "googtag",
+                                             "parameter":  [
+                                                               {
+                                                                   "type":  "TEMPLATE",
+                                                                   "key":  "tagId",
+                                                                   "value":  "G-NLZXGGLFWB"
+                                                               }
+                                                           ],
+                                             "firingTriggerId":  [
+                                                                     "2147479573"
+                                                                 ],
+                                             "tagFiringOption":  "ONCE_PER_EVENT"
+                                         },
+                                         {
+                                             "accountId":  "6409855647",
+                                             "containerId":  "289934192",
+                                             "tagId":  "2",
+                                             "name":  "GA4 - GFOOD events (dataLayer)",
+                                             "type":  "gaawe",
+                                             "parameter":  [
+                                                               {
+                                                                   "type":  "TEMPLATE",
+                                                                   "key":  "eventName",
+                                                                   "value":  "{{Event}}"
+                                                               },
+                                                               {
+                                                                   "type":  "TEMPLATE",
+                                                                   "key":  "measurementIdOverride",
+                                                                   "value":  "G-NLZXGGLFWB"
+                                                               },
+                                                               {
+                                                                   "type":  "BOOLEAN",
+                                                                   "key":  "sendEcommerceData",
+                                                                   "value":  "false"
+                                                               },
+                                                               {
+                                                                   "type":  "LIST",
+                                                                   "key":  "eventSettingsTable",
+                                                                   "list":  [
+                                                                                {
+                                                                                    "type":  "MAP",
+                                                                                    "map":  [
+                                                                                                {
+                                                                                                    "type":  "TEMPLATE",
+                                                                                                    "key":  "parameter",
+                                                                                                    "value":  "flavor_name"
+                                                                                                },
+                                                                                                {
+                                                                                                    "type":  "TEMPLATE",
+                                                                                                    "key":  "parameterValue",
+                                                                                                    "value":  "{{DLV - flavor_name}}"
+                                                                                                }
+                                                                                            ]
+                                                                                },
+                                                                                {
+                                                                                    "type":  "MAP",
+                                                                                    "map":  [
+                                                                                                {
+                                                                                                    "type":  "TEMPLATE",
+                                                                                                    "key":  "parameter",
+                                                                                                    "value":  "flavor_type"
+                                                                                                },
+                                                                                                {
+                                                                                                    "type":  "TEMPLATE",
+                                                                                                    "key":  "parameterValue",
+                                                                                                    "value":  "{{DLV - flavor_type}}"
+                                                                                                }
+                                                                                            ]
+                                                                                },
+                                                                                {
+                                                                                    "type":  "MAP",
+                                                                                    "map":  [
+                                                                                                {
+                                                                                                    "type":  "TEMPLATE",
+                                                                                                    "key":  "parameter",
+                                                                                                    "value":  "flavor_count"
+                                                                                                },
+                                                                                                {
+                                                                                                    "type":  "TEMPLATE",
+                                                                                                    "key":  "parameterValue",
+                                                                                                    "value":  "{{DLV - flavor_count}}"
+                                                                                                }
+                                                                                            ]
+                                                                                },
+                                                                                {
+                                                                                    "type":  "MAP",
+                                                                                    "map":  [
+                                                                                                {
+                                                                                                    "type":  "TEMPLATE",
+                                                                                                    "key":  "parameter",
+                                                                                                    "value":  "flavors"
+                                                                                                },
+                                                                                                {
+                                                                                                    "type":  "TEMPLATE",
+                                                                                                    "key":  "parameterValue",
+                                                                                                    "value":  "{{DLV - flavors}}"
+                                                                                                }
+                                                                                            ]
+                                                                                },
+                                                                                {
+                                                                                    "type":  "MAP",
+                                                                                    "map":  [
+                                                                                                {
+                                                                                                    "type":  "TEMPLATE",
+                                                                                                    "key":  "parameter",
+                                                                                                    "value":  "source"
+                                                                                                },
+                                                                                                {
+                                                                                                    "type":  "TEMPLATE",
+                                                                                                    "key":  "parameterValue",
+                                                                                                    "value":  "{{DLV - source}}"
+                                                                                                }
+                                                                                            ]
+                                                                                },
+                                                                                {
+                                                                                    "type":  "MAP",
+                                                                                    "map":  [
+                                                                                                {
+                                                                                                    "type":  "TEMPLATE",
+                                                                                                    "key":  "parameter",
+                                                                                                    "value":  "role"
+                                                                                                },
+                                                                                                {
+                                                                                                    "type":  "TEMPLATE",
+                                                                                                    "key":  "parameterValue",
+                                                                                                    "value":  "{{DLV - role}}"
+                                                                                                }
+                                                                                            ]
+                                                                                },
+                                                                                {
+                                                                                    "type":  "MAP",
+                                                                                    "map":  [
+                                                                                                {
+                                                                                                    "type":  "TEMPLATE",
+                                                                                                    "key":  "parameter",
+                                                                                                    "value":  "cta_name"
+                                                                                                },
+                                                                                                {
+                                                                                                    "type":  "TEMPLATE",
+                                                                                                    "key":  "parameterValue",
+                                                                                                    "value":  "{{DLV - cta_name}}"
+                                                                                                }
+                                                                                            ]
+                                                                                },
+                                                                                {
+                                                                                    "type":  "MAP",
+                                                                                    "map":  [
+                                                                                                {
+                                                                                                    "type":  "TEMPLATE",
+                                                                                                    "key":  "parameter",
+                                                                                                    "value":  "cta_location"
+                                                                                                },
+                                                                                                {
+                                                                                                    "type":  "TEMPLATE",
+                                                                                                    "key":  "parameterValue",
+                                                                                                    "value":  "{{DLV - cta_location}}"
+                                                                                                }
+                                                                                            ]
+                                                                                },
+                                                                                {
+                                                                                    "type":  "MAP",
+                                                                                    "map":  [
+                                                                                                {
+                                                                                                    "type":  "TEMPLATE",
+                                                                                                    "key":  "parameter",
+                                                                                                    "value":  "filter_name"
+                                                                                                },
+                                                                                                {
+                                                                                                    "type":  "TEMPLATE",
+                                                                                                    "key":  "parameterValue",
+                                                                                                    "value":  "{{DLV - filter_name}}"
+                                                                                                }
+                                                                                            ]
+                                                                                },
+                                                                                {
+                                                                                    "type":  "MAP",
+                                                                                    "map":  [
+                                                                                                {
+                                                                                                    "type":  "TEMPLATE",
+                                                                                                    "key":  "parameter",
+                                                                                                    "value":  "section_name"
+                                                                                                },
+                                                                                                {
+                                                                                                    "type":  "TEMPLATE",
+                                                                                                    "key":  "parameterValue",
+                                                                                                    "value":  "{{DLV - section_name}}"
+                                                                                                }
+                                                                                            ]
+                                                                                },
+                                                                                {
+                                                                                    "type":  "MAP",
+                                                                                    "map":  [
+                                                                                                {
+                                                                                                    "type":  "TEMPLATE",
+                                                                                                    "key":  "parameter",
+                                                                                                    "value":  "error_fields"
+                                                                                                },
+                                                                                                {
+                                                                                                    "type":  "TEMPLATE",
+                                                                                                    "key":  "parameterValue",
+                                                                                                    "value":  "{{DLV - error_fields}}"
+                                                                                                }
+                                                                                            ]
+                                                                                },
+                                                                                {
+                                                                                    "type":  "MAP",
+                                                                                    "map":  [
+                                                                                                {
+                                                                                                    "type":  "TEMPLATE",
+                                                                                                    "key":  "parameter",
+                                                                                                    "value":  "error_message"
+                                                                                                },
+                                                                                                {
+                                                                                                    "type":  "TEMPLATE",
+                                                                                                    "key":  "parameterValue",
+                                                                                                    "value":  "{{DLV - error_message}}"
+                                                                                                }
+                                                                                            ]
+                                                                                }
+                                                                            ]
+                                                               }
+                                                           ],
+                                             "firingTriggerId":  [
+                                                                     "101"
+                                                                 ],
+                                             "tagFiringOption":  "ONCE_PER_EVENT"
+                                         }
+                                     ],
+                             "trigger":  [
+                                             {
+                                                 "accountId":  "6409855647",
+                                                 "containerId":  "289934192",
+                                                 "triggerId":  "101",
+                                                 "name":  "CE - GFOOD events",
+                                                 "type":  "CUSTOM_EVENT",
+                                                 "customEventFilter":  [
+                                                                           {
+                                                                               "type":  "MATCH_REGEX",
+                                                                               "parameter":  [
+                                                                                                 {
+                                                                                                     "type":  "TEMPLATE",
+                                                                                                     "key":  "arg0",
+                                                                                                     "value":  "{{_event}}"
+                                                                                                 },
+                                                                                                 {
+                                                                                                     "type":  "TEMPLATE",
+                                                                                                     "key":  "arg1",
+                                                                                                     "value":  "^(select_flavor|deselect_flavor|flavor_limit_reached|filter_flavors|cta_click|section_view|quote_form_start|quote_form_error|generate_lead|quote_submit_error)$"
+                                                                                                 }
+                                                                                             ]
+                                                                           }
+                                                                       ]
+                                             }
+                                         ],
+                             "variable":  [
+                                              {
+                                                  "accountId":  "6409855647",
+                                                  "containerId":  "289934192",
+                                                  "variableId":  "1",
+                                                  "name":  "DLV - flavor_name",
+                                                  "type":  "v",
+                                                  "parameter":  [
+                                                                    {
+                                                                        "type":  "INTEGER",
+                                                                        "key":  "dataLayerVersion",
+                                                                        "value":  "2"
+                                                                    },
+                                                                    {
+                                                                        "type":  "BOOLEAN",
+                                                                        "key":  "setDefaultValue",
+                                                                        "value":  "false"
+                                                                    },
+                                                                    {
+                                                                        "type":  "TEMPLATE",
+                                                                        "key":  "name",
+                                                                        "value":  "flavor_name"
+                                                                    }
+                                                                ]
+                                              },
+                                              {
+                                                  "accountId":  "6409855647",
+                                                  "containerId":  "289934192",
+                                                  "variableId":  "2",
+                                                  "name":  "DLV - flavor_type",
+                                                  "type":  "v",
+                                                  "parameter":  [
+                                                                    {
+                                                                        "type":  "INTEGER",
+                                                                        "key":  "dataLayerVersion",
+                                                                        "value":  "2"
+                                                                    },
+                                                                    {
+                                                                        "type":  "BOOLEAN",
+                                                                        "key":  "setDefaultValue",
+                                                                        "value":  "false"
+                                                                    },
+                                                                    {
+                                                                        "type":  "TEMPLATE",
+                                                                        "key":  "name",
+                                                                        "value":  "flavor_type"
+                                                                    }
+                                                                ]
+                                              },
+                                              {
+                                                  "accountId":  "6409855647",
+                                                  "containerId":  "289934192",
+                                                  "variableId":  "3",
+                                                  "name":  "DLV - flavor_count",
+                                                  "type":  "v",
+                                                  "parameter":  [
+                                                                    {
+                                                                        "type":  "INTEGER",
+                                                                        "key":  "dataLayerVersion",
+                                                                        "value":  "2"
+                                                                    },
+                                                                    {
+                                                                        "type":  "BOOLEAN",
+                                                                        "key":  "setDefaultValue",
+                                                                        "value":  "false"
+                                                                    },
+                                                                    {
+                                                                        "type":  "TEMPLATE",
+                                                                        "key":  "name",
+                                                                        "value":  "flavor_count"
+                                                                    }
+                                                                ]
+                                              },
+                                              {
+                                                  "accountId":  "6409855647",
+                                                  "containerId":  "289934192",
+                                                  "variableId":  "4",
+                                                  "name":  "DLV - flavors",
+                                                  "type":  "v",
+                                                  "parameter":  [
+                                                                    {
+                                                                        "type":  "INTEGER",
+                                                                        "key":  "dataLayerVersion",
+                                                                        "value":  "2"
+                                                                    },
+                                                                    {
+                                                                        "type":  "BOOLEAN",
+                                                                        "key":  "setDefaultValue",
+                                                                        "value":  "false"
+                                                                    },
+                                                                    {
+                                                                        "type":  "TEMPLATE",
+                                                                        "key":  "name",
+                                                                        "value":  "flavors"
+                                                                    }
+                                                                ]
+                                              },
+                                              {
+                                                  "accountId":  "6409855647",
+                                                  "containerId":  "289934192",
+                                                  "variableId":  "5",
+                                                  "name":  "DLV - source",
+                                                  "type":  "v",
+                                                  "parameter":  [
+                                                                    {
+                                                                        "type":  "INTEGER",
+                                                                        "key":  "dataLayerVersion",
+                                                                        "value":  "2"
+                                                                    },
+                                                                    {
+                                                                        "type":  "BOOLEAN",
+                                                                        "key":  "setDefaultValue",
+                                                                        "value":  "false"
+                                                                    },
+                                                                    {
+                                                                        "type":  "TEMPLATE",
+                                                                        "key":  "name",
+                                                                        "value":  "source"
+                                                                    }
+                                                                ]
+                                              },
+                                              {
+                                                  "accountId":  "6409855647",
+                                                  "containerId":  "289934192",
+                                                  "variableId":  "6",
+                                                  "name":  "DLV - role",
+                                                  "type":  "v",
+                                                  "parameter":  [
+                                                                    {
+                                                                        "type":  "INTEGER",
+                                                                        "key":  "dataLayerVersion",
+                                                                        "value":  "2"
+                                                                    },
+                                                                    {
+                                                                        "type":  "BOOLEAN",
+                                                                        "key":  "setDefaultValue",
+                                                                        "value":  "false"
+                                                                    },
+                                                                    {
+                                                                        "type":  "TEMPLATE",
+                                                                        "key":  "name",
+                                                                        "value":  "role"
+                                                                    }
+                                                                ]
+                                              },
+                                              {
+                                                  "accountId":  "6409855647",
+                                                  "containerId":  "289934192",
+                                                  "variableId":  "7",
+                                                  "name":  "DLV - cta_name",
+                                                  "type":  "v",
+                                                  "parameter":  [
+                                                                    {
+                                                                        "type":  "INTEGER",
+                                                                        "key":  "dataLayerVersion",
+                                                                        "value":  "2"
+                                                                    },
+                                                                    {
+                                                                        "type":  "BOOLEAN",
+                                                                        "key":  "setDefaultValue",
+                                                                        "value":  "false"
+                                                                    },
+                                                                    {
+                                                                        "type":  "TEMPLATE",
+                                                                        "key":  "name",
+                                                                        "value":  "cta_name"
+                                                                    }
+                                                                ]
+                                              },
+                                              {
+                                                  "accountId":  "6409855647",
+                                                  "containerId":  "289934192",
+                                                  "variableId":  "8",
+                                                  "name":  "DLV - cta_location",
+                                                  "type":  "v",
+                                                  "parameter":  [
+                                                                    {
+                                                                        "type":  "INTEGER",
+                                                                        "key":  "dataLayerVersion",
+                                                                        "value":  "2"
+                                                                    },
+                                                                    {
+                                                                        "type":  "BOOLEAN",
+                                                                        "key":  "setDefaultValue",
+                                                                        "value":  "false"
+                                                                    },
+                                                                    {
+                                                                        "type":  "TEMPLATE",
+                                                                        "key":  "name",
+                                                                        "value":  "cta_location"
+                                                                    }
+                                                                ]
+                                              },
+                                              {
+                                                  "accountId":  "6409855647",
+                                                  "containerId":  "289934192",
+                                                  "variableId":  "9",
+                                                  "name":  "DLV - filter_name",
+                                                  "type":  "v",
+                                                  "parameter":  [
+                                                                    {
+                                                                        "type":  "INTEGER",
+                                                                        "key":  "dataLayerVersion",
+                                                                        "value":  "2"
+                                                                    },
+                                                                    {
+                                                                        "type":  "BOOLEAN",
+                                                                        "key":  "setDefaultValue",
+                                                                        "value":  "false"
+                                                                    },
+                                                                    {
+                                                                        "type":  "TEMPLATE",
+                                                                        "key":  "name",
+                                                                        "value":  "filter_name"
+                                                                    }
+                                                                ]
+                                              },
+                                              {
+                                                  "accountId":  "6409855647",
+                                                  "containerId":  "289934192",
+                                                  "variableId":  "10",
+                                                  "name":  "DLV - section_name",
+                                                  "type":  "v",
+                                                  "parameter":  [
+                                                                    {
+                                                                        "type":  "INTEGER",
+                                                                        "key":  "dataLayerVersion",
+                                                                        "value":  "2"
+                                                                    },
+                                                                    {
+                                                                        "type":  "BOOLEAN",
+                                                                        "key":  "setDefaultValue",
+                                                                        "value":  "false"
+                                                                    },
+                                                                    {
+                                                                        "type":  "TEMPLATE",
+                                                                        "key":  "name",
+                                                                        "value":  "section_name"
+                                                                    }
+                                                                ]
+                                              },
+                                              {
+                                                  "accountId":  "6409855647",
+                                                  "containerId":  "289934192",
+                                                  "variableId":  "11",
+                                                  "name":  "DLV - error_fields",
+                                                  "type":  "v",
+                                                  "parameter":  [
+                                                                    {
+                                                                        "type":  "INTEGER",
+                                                                        "key":  "dataLayerVersion",
+                                                                        "value":  "2"
+                                                                    },
+                                                                    {
+                                                                        "type":  "BOOLEAN",
+                                                                        "key":  "setDefaultValue",
+                                                                        "value":  "false"
+                                                                    },
+                                                                    {
+                                                                        "type":  "TEMPLATE",
+                                                                        "key":  "name",
+                                                                        "value":  "error_fields"
+                                                                    }
+                                                                ]
+                                              },
+                                              {
+                                                  "accountId":  "6409855647",
+                                                  "containerId":  "289934192",
+                                                  "variableId":  "12",
+                                                  "name":  "DLV - error_message",
+                                                  "type":  "v",
+                                                  "parameter":  [
+                                                                    {
+                                                                        "type":  "INTEGER",
+                                                                        "key":  "dataLayerVersion",
+                                                                        "value":  "2"
+                                                                    },
+                                                                    {
+                                                                        "type":  "BOOLEAN",
+                                                                        "key":  "setDefaultValue",
+                                                                        "value":  "false"
+                                                                    },
+                                                                    {
+                                                                        "type":  "TEMPLATE",
+                                                                        "key":  "name",
+                                                                        "value":  "error_message"
+                                                                    }
+                                                                ]
+                                              }
+                                          ],
+                             "builtInVariable":  [
+                                                     {
+                                                         "accountId":  "6409855647",
+                                                         "containerId":  "289934192",
+                                                         "type":  "PAGE_URL",
+                                                         "name":  "Page URL"
+                                                     },
+                                                     {
+                                                         "accountId":  "6409855647",
+                                                         "containerId":  "289934192",
+                                                         "type":  "PAGE_PATH",
+                                                         "name":  "Page Path"
+                                                     },
+                                                     {
+                                                         "accountId":  "6409855647",
+                                                         "containerId":  "289934192",
+                                                         "type":  "EVENT",
+                                                         "name":  "Event"
+                                                     }
+                                                 ]
+                         }
+}
