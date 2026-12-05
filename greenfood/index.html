@@ -16,7 +16,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta property="og:description" content="11 hương vị cho pantry văn phòng. Chọn tối đa 4 vị, nhận báo giá riêng cho doanh nghiệp.">
 <meta property="og:image" content="https://greenfood.food/img/p09-tuong-den.jpg">
 <meta name="theme-color" content="#0a7a1c">
-<link rel="icon" href="img/logo-color.png">
+<link rel="icon" href="img/logo-gfood.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -29,7 +29,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   --display:"Baloo 2",system-ui,sans-serif; --body:"Be Vietnam Pro",system-ui,sans-serif;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
 html,body{overflow-x:clip}
 body{margin:0;font-family:var(--body);color:var(--ink);background:var(--cream);line-height:1.55;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
@@ -51,8 +51,8 @@ h1,h2,h3{font-family:var(--display);line-height:1.02;margin:0;letter-spacing:-.0
 /* NAV */
 .nav{position:sticky;top:0;z-index:50;background:rgba(255,250,240,.86);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid transparent;transition:border-color .3s}
 .nav.scrolled{border-color:var(--line)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
-.nav .logo img{height:40px;width:auto}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:80px;gap:20px}
+.nav .logo img{height:64px;width:auto}
 .nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;font-weight:600;font-size:.95rem}
 .nav ul a{text-decoration:none;opacity:.8}.nav ul a:hover{opacity:1;color:var(--g-700)}
 .nav .btn{padding:12px 20px;font-size:.92rem;box-shadow:0 5px 0 #c9a600}
@@ -227,7 +227,7 @@ form.quote.sent .fields{display:none} form.quote.sent .thanks{display:block}
 /* FOOTER */
 footer{background:var(--g-900);color:rgba(255,255,255,.8);padding:64px 0 40px;margin-top:110px}
 footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:flex-start}
-footer .flogo{height:46px;width:auto;filter:brightness(0) invert(1)}
+footer .flogo{height:64px;width:auto}
 footer p{margin:10px 0 0;max-width:40ch}
 footer .cert{display:flex;gap:10px;flex-wrap:wrap}
 footer .cert span{border:1px solid rgba(255,255,255,.25);padding:8px 14px;border-radius:999px;font-size:.85rem;font-weight:600}
@@ -245,11 +245,11 @@ footer .copy{width:100%;border-top:1px solid rgba(255,255,255,.12);padding-top:2
 
 <header class="nav" id="nav">
   <div class="wrap">
-    <a class="logo" href="#top" data-cta="nav_logo" aria-label="GFOOD – Thực phẩm xanh"><img src="img/logo-color.png" alt="GFOOD Thực phẩm xanh" width="900" height="290"></a>
+    <a class="logo" href="#top" data-cta="nav_logo" aria-label="GFOOD – Thực phẩm xanh"><img src="img/logo-gfood.png" alt="GFOOD" width="638" height="464"></a>
     <ul>
-      <li><a href="#vi-sao" data-cta="nav_menu">Vì sao GFOOD</a></li>
-      <li><a href="#huong-vi" data-cta="nav_menu">11 hương vị</a></li>
-      <li><a href="#quy-trinh" data-cta="nav_menu">Quy trình</a></li>
+      <li><a href="#vi-sao" data-cta="nav_menu">Vì sao Greenfood</a></li>
+      <li><a href="#huong-vi" data-cta="nav_menu">Lựa chọn vị mì</a></li>
+      <li><a href="#quy-trinh" data-cta="nav_menu">Nhận báo giá</a></li>
     </ul>
     <a class="btn btn-yellow" href="#bao-gia" data-cta="nav">Nhận báo giá</a>
   </div>
@@ -288,7 +288,7 @@ footer .copy{width:100%;border-top:1px solid rgba(255,255,255,.12);padding-top:2
 <section id="vi-sao">
   <div class="wrap">
     <div class="sec-head reveal">
-      <div><span class="eyebrow g">Vì sao chọn GFOOD</span><h2>Bữa nhẹ ngon, hồ sơ đầy đủ</h2></div>
+      <div><span class="eyebrow g">Vì sao chọn Greenfood</span><h2 style="max-width:22ch">Bữa nhẹ ngon miệng cho nhân viên, hồ sơ minh bạch cho doanh nghiệp</h2></div>
       <p>Công ty Cổ phần Thực Phẩm Xanh (GREENFOOD) mang đến lựa chọn mì ăn liền cho khu vực pantry, giờ nghỉ giữa ca và các hoạt động nội bộ của doanh nghiệp.</p>
     </div>
     <div class="why-grid">
@@ -397,7 +397,7 @@ footer .copy{width:100%;border-top:1px solid rgba(255,255,255,.12);padding-top:2
 <footer>
   <div class="wrap">
     <div>
-      <img class="flogo" src="img/logo-mono.png" alt="GFOOD" width="900" height="290">
+      <img class="flogo" src="img/logo-gfood.png" alt="GFOOD" width="638" height="464">
       <p>Công ty Cổ phần Thực Phẩm Xanh (GREENFOOD) · Thành lập từ 1996.</p>
     </div>
     <div class="cert"><span>ISO 22000:2018</span><span>ATTP</span><span>Hồ sơ công bố &amp; kiểm nghiệm</span></div>

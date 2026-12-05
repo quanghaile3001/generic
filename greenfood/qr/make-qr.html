@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><title>QR gfood.com.vn/bao-gia</title>
+<script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.min.js"></script>
+<style>body{font-family:system-ui;background:#f4f4f4;display:flex;gap:24px;padding:24px;flex-wrap:wrap}canvas{background:#fff;width:300px;height:300px;box-shadow:0 4px 16px rgba(0,0,0,.15)}p{margin:6px 0;font-size:13px}</style>
+</head><body>
+<div><canvas id="plain"></canvas><p>QR thường</p></div>
+<div><canvas id="logo"></canvas><p>QR có logo</p></div>
+<script>
+const URL_ = "https://gfood.com.vn/bao-gia/";
+const SIZE = 1200, MARGIN = 4, DARK = "#08561a";
+
+function draw(canvas, withLogo, logoImg){
+  const qr = qrcode(0, "H"); qr.addData(URL_); qr.make();
+  const n = qr.getModuleCount(), cell = Math.floor(SIZE / (n + MARGIN*2)), px = cell*(n+MARGIN*2);
+  canvas.width = canvas.height = px;
+  const g = canvas.getContext("2d");
+  g.fillStyle = "#fff"; g.fillRect(0,0,px,px); g.fillStyle = DARK;
+  for (let r=0;r<n;r++) for (let c=0;c<n;c++) if (qr.isDark(r,c)) g.fillRect((c+MARGIN)*cell,(r+MARGIN)*cell,cell,cell);
+  if (withLogo && logoImg){
+    // badge ~ 22% of the code width keeps well inside error-correction level H (30%)
+    const bw = Math.round(n*cell*0.30), bh = Math.round(bw*logoImg.height/logoImg.width) + Math.round(cell*1.6);
+    const bx = Math.round((px-bw)/2), by = Math.round((px-bh)/2), pad = Math.round(cell*0.8);
+    g.fillStyle="#fff"; g.beginPath(); g.roundRect(bx-pad,by-pad,bw+pad*2,bh+pad*2,cell*1.5); g.fill();
+    g.drawImage(logoImg, bx, by + (bh - bw*logoImg.height/logoImg.width)/2, bw, bw*logoImg.height/logoImg.width);
+  }
+  return {modules:n, px};
+}
+function decode(canvas){
+  const d = canvas.getContext("2d").getImageData(0,0,canvas.width,canvas.height);
+  const r = jsQR(d.data, d.width, d.height); return r ? r.data : null;
+}
+window.result = new Promise(res=>{
+  const img = new Image(); img.onload = ()=>{
+    const a = draw(document.getElementById("plain"), false);
+    const b = draw(document.getElementById("logo"), true, img);
+    res({plain:{...a, decoded:decode(document.getElementById("plain"))}, logo:{...b, decoded:decode(document.getElementById("logo"))}});
+  };
+  img.onerror = ()=>res({error:"logo load failed"});
+  img.src = "../img/logo-color.png";
+});
+</script>
+</body></html>
